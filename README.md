@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Returning Buyers](./practice/sql/returning-buyers) | SQL | Medium | 2026-12-01 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Medium | 2026-12-01 |
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-11-30 |
 | [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-11-29 |
