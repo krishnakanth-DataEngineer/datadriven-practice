@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Three Peaks](./practice/sql/three-peaks) | SQL | Hard | 2026-12-02 |
 | [Returning Buyers](./practice/sql/returning-buyers) | SQL | Medium | 2026-12-01 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Medium | 2026-12-01 |
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-11-30 |
