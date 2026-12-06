@@ -11,7 +11,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 | [Content Sorted by Duration](./practice/sql/content-sorted-by-duration) | SQL | Easy | 2026-12-05 |
 | [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Medium | 2026-12-04 |
 | [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Easy | 2026-12-04 |
-| [The Seventh Day](./practice/sql/the-seventh-day) | SQL | Medium | 2026-12-03 |
+| [The Seventh Day](./practice/sql/the-seventh-day) | SQL | Hard | 2026-12-03 |
 | [Customer Full Name Concat](./practice/sql/customer-full-name-concat) | SQL | Medium | 2026-12-02 |
 | [Three Peaks](./practice/sql/three-peaks) | SQL | Hard | 2026-12-02 |
 | [Returning Buyers](./practice/sql/returning-buyers) | SQL | Hard | 2026-12-01 |
