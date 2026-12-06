@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Content Sorted by Duration](./practice/sql/content-sorted-by-duration) | SQL | Easy | 2026-12-05 |
+| [Content Sorted by Duration](./practice/sql/content-sorted-by-duration) | SQL | Hard | 2026-12-05 |
 | [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Easy | 2026-12-04 |
 | [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Medium | 2026-12-04 |
 | [The Seventh Day](./practice/sql/the-seventh-day) | SQL | Hard | 2026-12-03 |
