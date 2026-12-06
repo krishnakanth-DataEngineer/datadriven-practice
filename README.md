@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 | [Customer Full Name Concat](./practice/sql/customer-full-name-concat) | SQL | Easy | 2026-12-02 |
 | [Three Peaks](./practice/sql/three-peaks) | SQL | Hard | 2026-12-02 |
 | [Returning Buyers](./practice/sql/returning-buyers) | SQL | Medium | 2026-12-01 |
-| [Deep Pockets](./practice/sql/deep-pockets) | SQL | Medium | 2026-12-01 |
+| [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-12-01 |
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-11-30 |
 | [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-11-29 |
 | [Feature Flag Engagement Impact](./practice/sql/feature-flag-engagement-impact) | SQL | Hard | 2026-11-28 |
