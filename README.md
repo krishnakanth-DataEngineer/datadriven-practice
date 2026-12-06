@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-11-30 |
 | [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-11-29 |
 | [Feature Flag Engagement Impact](./practice/sql/feature-flag-engagement-impact) | SQL | Hard | 2026-11-28 |
-| [Long Messages](./practice/sql/long-messages) | SQL | Medium | 2026-11-27 |
+| [Long Messages](./practice/sql/long-messages) | SQL | Hard | 2026-11-27 |
 | [Metric Range by Department](./practice/sql/metric-range-by-department) | SQL | Hard | 2026-11-26 |
 | [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-11-25 |
 | [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-11-25 |
