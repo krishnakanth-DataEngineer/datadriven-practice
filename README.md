@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Alert Response Breakdown](./practice/sql/alert-response-breakdown) | SQL | Medium | 2026-12-08 |
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-12-07 |
 | [Weekly Build Status Report](./practice/sql/weekly-build-status-report) | SQL | Hard | 2026-12-06 |
 | [Content Sorted by Duration](./practice/sql/content-sorted-by-duration) | SQL | Hard | 2026-12-05 |
