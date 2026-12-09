@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Balance of Arms](./practice/sql/balance-of-arms) | SQL | Hard | 2026-12-09 |
 | [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-12-09 |
 | [Alert Response Breakdown](./practice/sql/alert-response-breakdown) | SQL | Medium | 2026-12-08 |
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-12-07 |
