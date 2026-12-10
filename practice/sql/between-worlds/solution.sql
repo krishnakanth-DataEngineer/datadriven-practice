@@ -17,4 +17,3 @@ from valid_users v left join user_sessions u
 on v.user_id =u.user_id
 join devices d
 on d.device_id = u.device_id
-where os_name is not null and device_type is not null
