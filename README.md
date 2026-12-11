@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Alert Severity](./practice/sql/alert-severity) | SQL | Hard | 2026-12-11 |
 | [Daily Session and User Counts](./practice/sql/daily-session-and-user-counts) | SQL | Easy | 2026-12-11 |
 | [Between Worlds](./practice/sql/between-worlds) | SQL | Hard | 2026-12-10 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-12-10 |
