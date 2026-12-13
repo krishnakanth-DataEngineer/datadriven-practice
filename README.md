@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Mobile Event Counts](./practice/sql/mobile-event-counts) | SQL | Medium | 2026-12-13 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-12-13 |
 | [User Devices](./practice/sql/user-devices) | SQL | Medium | 2026-12-12 |
 | [Weekend Warriors](./practice/sql/weekend-warriors) | SQL | Medium | 2026-12-12 |
