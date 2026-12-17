@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Beyond the Pacific](./practice/sql/beyond-the-pacific) | SQL | Hard | 2026-12-17 |
 | [Parallel Traces](./practice/sql/parallel-traces) | SQL | Hard | 2026-12-17 |
 | [Repeat Buyers Across Halves](./practice/sql/repeat-buyers-across-halves) | SQL | Medium | 2026-12-16 |
 | [Product Name Letter Replace](./practice/sql/product-name-letter-replace) | SQL | Easy | 2026-12-16 |
