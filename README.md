@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Same Aisle](./practice/sql/the-same-aisle) | SQL | Medium | 2026-12-18 |
 | [What's in a Name](./practice/sql/what-s-in-a-name) | SQL | Hard | 2026-12-18 |
 | [Beyond the Pacific](./practice/sql/beyond-the-pacific) | SQL | Hard | 2026-12-17 |
 | [Parallel Traces](./practice/sql/parallel-traces) | SQL | Hard | 2026-12-17 |
