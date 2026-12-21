@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Months in Motion](./practice/sql/months-in-motion) | SQL | Medium | 2026-12-21 |
 | [Top Performing Models](./practice/sql/top-performing-models) | SQL | Medium | 2026-12-19 |
 | [The Same Aisle](./practice/sql/the-same-aisle) | SQL | Medium | 2026-12-18 |
 | [What's in a Name](./practice/sql/what-s-in-a-name) | SQL | Hard | 2026-12-18 |
