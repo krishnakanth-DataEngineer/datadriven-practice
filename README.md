@@ -50,7 +50,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-11-25 |
 | [Top 2 Busiest API Slots](./practice/sql/top-2-busiest-api-slots) | SQL | Hard | 2026-11-24 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-11-22 |
-| [Normalization Tradeoffs in Practice](./practice/sql/normalization-tradeoffs-in-practice) | SQL | Easy | 2026-11-22 |
+| [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-11-22 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-11-20 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-11-19 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-11-18 |
