@@ -31,7 +31,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 | [Balance of Arms](./practice/sql/balance-of-arms) | SQL | Hard | 2026-12-09 |
 | [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-12-09 |
 | [Sleepless on Call](./practice/sql/sleepless-on-call) | SQL | Medium | 2026-12-08 |
-| [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-12-07 |
+| [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-12-07 |
 | [A Week of Endings](./practice/sql/a-week-of-endings) | SQL | Hard | 2026-12-06 |
 | [In the Longest Shadow](./practice/sql/in-the-longest-shadow) | SQL | Hard | 2026-12-05 |
 | [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Easy | 2026-12-04 |
