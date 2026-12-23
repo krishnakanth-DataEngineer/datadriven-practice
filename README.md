@@ -25,7 +25,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-12-13 |
 | [Signed In Elsewhere](./practice/sql/signed-in-elsewhere) | SQL | Medium | 2026-12-12 |
 | [Weekend Warriors](./practice/sql/weekend-warriors) | SQL | Medium | 2026-12-12 |
-| [Alert Severity](./practice/sql/alert-severity) | SQL | Hard | 2026-12-11 |
+| [Nothing in Between](./practice/sql/nothing-in-between) | SQL | Hard | 2026-12-11 |
 | [Crowd Size](./practice/sql/crowd-size) | SQL | Easy | 2026-12-11 |
 | [Between Worlds](./practice/sql/between-worlds) | SQL | Hard | 2026-12-10 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-12-10 |
