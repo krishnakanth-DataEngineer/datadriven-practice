@@ -54,7 +54,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-11-20 |
 | [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-11-19 |
 | [Active Campaigns](./practice/sql/active-campaigns) | SQL | Hard | 2026-11-18 |
-| [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Easy | 2026-11-17 |
+| [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-11-17 |
 | [Name Recognition](./practice/sql/name-recognition) | SQL | Medium | 2026-11-16 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-11-14 |
 | [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-11-13 |
