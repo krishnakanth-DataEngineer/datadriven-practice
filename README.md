@@ -48,7 +48,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 | [Metric Range by Department](./practice/sql/metric-range-by-department) | SQL | Hard | 2026-11-26 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-11-25 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-11-25 |
-| [Top 2 Busiest API Slots](./practice/sql/top-2-busiest-api-slots) | SQL | Hard | 2026-11-24 |
+| [The Breaking Hours](./practice/sql/the-breaking-hours) | SQL | Hard | 2026-11-24 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-11-22 |
 | [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-11-22 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-11-20 |
