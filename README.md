@@ -46,7 +46,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 | [Feature Flag Engagement Impact](./practice/sql/feature-flag-engagement-impact) | SQL | Hard | 2026-11-28 |
 | [Long Messages](./practice/sql/long-messages) | SQL | Hard | 2026-11-27 |
 | [Metric Range by Department](./practice/sql/metric-range-by-department) | SQL | Hard | 2026-11-26 |
-| [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-11-25 |
+| [All Green](./practice/sql/all-green) | SQL | Easy | 2026-11-25 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-11-25 |
 | [Top 2 Busiest API Slots](./practice/sql/top-2-busiest-api-slots) | SQL | Hard | 2026-11-24 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-11-22 |
