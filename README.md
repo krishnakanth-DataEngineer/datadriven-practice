@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 |---|---|---|---|
 | [Retried Failed API Calls](./practice/sql/retried-failed-api-calls) | SQL | Hard | 2026-12-21 |
 | [Months in Motion](./practice/sql/months-in-motion) | SQL | Medium | 2026-12-21 |
-| [Top Performing Models](./practice/sql/top-performing-models) | SQL | Medium | 2026-12-19 |
+| [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-12-19 |
 | [The Same Aisle](./practice/sql/the-same-aisle) | SQL | Medium | 2026-12-18 |
 | [What's in a Name](./practice/sql/what-s-in-a-name) | SQL | Hard | 2026-12-18 |
 | [Beyond the Pacific](./practice/sql/beyond-the-pacific) | SQL | Hard | 2026-12-17 |
