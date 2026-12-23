@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [Loaded Dice](./practice/sql/loaded-dice) | SQL | Hard | 2026-12-23 |
-| [Retried Failed API Calls](./practice/sql/retried-failed-api-calls) | SQL | Hard | 2026-12-21 |
+| [Give It a Minute](./practice/sql/give-it-a-minute) | SQL | Hard | 2026-12-21 |
 | [Months in Motion](./practice/sql/months-in-motion) | SQL | Medium | 2026-12-21 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-12-19 |
 | [The Same Aisle](./practice/sql/the-same-aisle) | SQL | Medium | 2026-12-18 |
