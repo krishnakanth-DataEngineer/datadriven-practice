@@ -33,7 +33,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 | [Alert Response Breakdown](./practice/sql/alert-response-breakdown) | SQL | Medium | 2026-12-08 |
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-12-07 |
 | [Weekly Build Status Report](./practice/sql/weekly-build-status-report) | SQL | Hard | 2026-12-06 |
-| [Content Sorted by Duration](./practice/sql/content-sorted-by-duration) | SQL | Hard | 2026-12-05 |
+| [In the Longest Shadow](./practice/sql/in-the-longest-shadow) | SQL | Hard | 2026-12-05 |
 | [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Easy | 2026-12-04 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-12-04 |
 | [The Seventh Day](./practice/sql/the-seventh-day) | SQL | Hard | 2026-12-03 |
