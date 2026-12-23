@@ -29,7 +29,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 | [Between Worlds](./practice/sql/between-worlds) | SQL | Hard | 2026-12-10 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-12-10 |
 | [Balance of Arms](./practice/sql/balance-of-arms) | SQL | Hard | 2026-12-09 |
-| [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-12-09 |
+| [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-12-09 |
 | [Sleepless on Call](./practice/sql/sleepless-on-call) | SQL | Medium | 2026-12-08 |
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-12-07 |
 | [Weekly Build Status Report](./practice/sql/weekly-build-status-report) | SQL | Hard | 2026-12-06 |
