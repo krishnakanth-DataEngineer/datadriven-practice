@@ -42,7 +42,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 | [Returning Buyers](./practice/sql/returning-buyers) | SQL | Hard | 2026-12-01 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-12-01 |
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-11-30 |
-| [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-11-29 |
+| [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-11-29 |
 | [The Opening Crowd](./practice/sql/the-opening-crowd) | SQL | Hard | 2026-11-28 |
 | [Saying Too Much](./practice/sql/saying-too-much) | SQL | Hard | 2026-11-27 |
 | [Metric Range by Department](./practice/sql/metric-range-by-department) | SQL | Hard | 2026-11-26 |
