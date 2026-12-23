@@ -46,7 +46,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-11-29 |
 | [The Opening Crowd](./practice/sql/the-opening-crowd) | SQL | Hard | 2026-11-28 |
 | [Saying Too Much](./practice/sql/saying-too-much) | SQL | Hard | 2026-11-27 |
-| [Metric Range by Department](./practice/sql/metric-range-by-department) | SQL | Hard | 2026-11-26 |
+| [The Pecking Order](./practice/sql/the-pecking-order) | SQL | Hard | 2026-11-26 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-11-25 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-11-25 |
 | [The Breaking Hours](./practice/sql/the-breaking-hours) | SQL | Hard | 2026-11-24 |
