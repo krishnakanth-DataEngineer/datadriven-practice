@@ -16,7 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 | [What's in a Name](./practice/sql/what-s-in-a-name) | SQL | Hard | 2026-12-18 |
 | [Beyond the Pacific](./practice/sql/beyond-the-pacific) | SQL | Hard | 2026-12-17 |
 | [Parallel Traces](./practice/sql/parallel-traces) | SQL | Hard | 2026-12-17 |
-| [Repeat Buyers Across Halves](./practice/sql/repeat-buyers-across-halves) | SQL | Medium | 2026-12-16 |
+| [Still a Regular](./practice/sql/still-a-regular) | SQL | Medium | 2026-12-16 |
 | [One Last Look](./practice/sql/one-last-look) | SQL | Easy | 2026-12-16 |
 | [Yesterday's Crown](./practice/sql/yesterday-s-crown) | SQL | Hard | 2026-12-15 |
 | [Left On](./practice/sql/left-on) | SQL | Hard | 2026-12-14 |
