@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-12-24 |
 | [Loaded Dice](./practice/sql/loaded-dice) | SQL | Hard | 2026-12-23 |
 | [Give It a Minute](./practice/sql/give-it-a-minute) | SQL | Hard | 2026-12-21 |
 | [Months in Motion](./practice/sql/months-in-motion) | SQL | Medium | 2026-12-21 |
