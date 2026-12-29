@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Pods in Distress](./practice/sql/pods-in-distress) | SQL | Easy | 2026-12-29 |
 | [Blast Radius](./practice/sql/blast-radius) | SQL | Hard | 2026-12-26 |
 | [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-12-25 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-12-24 |
