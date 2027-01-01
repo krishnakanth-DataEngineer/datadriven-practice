@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Under Observation](./practice/sql/under-observation) | SQL | Medium | 2027-01-01 |
 | [A Cut Above](./practice/sql/a-cut-above) | SQL | Easy | 2027-01-01 |
 | [Slow Company](./practice/sql/slow-company) | SQL | Medium | 2026-12-31 |
 | [Two Sides of the Ledger](./practice/sql/two-sides-of-the-ledger) | SQL | Hard | 2026-12-30 |
