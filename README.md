@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shady_ermine_9439), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Proof of Life](./practice/sql/proof-of-life) | SQL | Easy | 2027-01-02 |
 | [Under Observation](./practice/sql/under-observation) | SQL | Medium | 2027-01-01 |
 | [A Cut Above](./practice/sql/a-cut-above) | SQL | Easy | 2027-01-01 |
 | [Slow Company](./practice/sql/slow-company) | SQL | Medium | 2026-12-31 |
